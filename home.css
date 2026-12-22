@@ -414,3 +414,24 @@ body{background:var(--brick)}
 /* In-app purchase graphic above "Ready to Brickify it?" */
 .cta-band .cta-art{display:block;width:160px;height:auto;margin:0 auto 18px}
 @media (max-width:560px){.cta-band .cta-art{width:120px}}
+
+/* free vs Lifetime at a glance */
+.bk-tiers{display:grid;grid-template-columns:1fr auto 1fr;align-items:stretch;gap:18px;max-width:960px;margin:40px auto 0}
+.bk-tier{border-radius:24px;padding:26px 26px 22px;text-align:left;box-shadow:0 22px 44px -26px rgba(0,0,0,.45)}
+.bk-tier h3{font-size:22px;font-weight:900;line-height:1.2;margin:6px 0 14px}
+.bk-tier ul{list-style:none;margin:0;padding:0}
+.bk-tier li{position:relative;padding:7px 0 7px 32px;font-size:16px;font-weight:700;line-height:1.35}
+.bk-tier li::before{content:"";position:absolute;left:0;top:8px;width:20px;height:20px;border-radius:50%;background-repeat:no-repeat;background-position:center;background-size:12px}
+.bk-tier-tag{display:inline-block;margin:0;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:900;letter-spacing:.4px;text-transform:uppercase}
+.bk-tier-free{background:#fff;color:var(--ink);border:3px solid var(--teal-deep)}
+.bk-tier-free .bk-tier-tag{background:var(--teal-deep);color:var(--cream)}
+.bk-tier-free h3{color:var(--teal-deep)}
+.bk-tier-free li::before{background-color:var(--teal-deep);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6.5 5 9l5-6' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.bk-tier-life{background:var(--brick);color:var(--cream);border:3px solid var(--brick)}
+.bk-tier-life .bk-tier-tag{background:var(--cream);color:var(--brick)}
+.bk-tier-life h3{color:var(--cream)}
+.bk-tier-life li::before{background-color:var(--cream);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6.5 5 9l5-6' fill='none' stroke='%2383412C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.bk-tier-plus{align-self:center;width:52px;height:52px;border-radius:50%;background:var(--pink-deep);color:var(--cream);font-size:34px;font-weight:900;line-height:50px;text-align:center}
+.bk-tiers-note{text-align:center;margin-top:22px;font-weight:800}
+@media (max-width:820px){.bk-tiers{grid-template-columns:1fr;gap:12px}.bk-tier-plus{justify-self:center}}
+#free .section-sub{color:var(--muted)}
